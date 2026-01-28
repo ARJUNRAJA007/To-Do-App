@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Add / Edit Task</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="header">
+        <h1 id="formTitle">Add Task</h1>
+
+        <a href="index.html" class="icon-btn">
+          <img src="icons/close.svg" alt="Back" />
+        </a>
+      </div>
+
+      <form id="taskForm" class="add-section column">
+        <input
+          type="text"
+          id="taskName"
+          placeholder="Task name"
+          autocomplete="off"
+        />
+        <small class="error" id="taskNameError"></small>
+
+        <textarea
+          id="taskDescription"
+          placeholder="Description"
+          rows="3"
+        ></textarea>
+        <small class="error" id="taskDescriptionError"></small>
+
+        <input type="date" id="taskDueDate" />
+        <small class="error" id="taskDueDateError"></small>
+
+        <button type="submit" class="icon-btn save-btn">
+          <img src="icons/add.svg" alt="Save" />
+        </button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
